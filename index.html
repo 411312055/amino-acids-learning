@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>20種胺基酸生化互動學習系統 | 20 Amino Acids Interactive Guide</title>
+  <meta name="description" content="全方位學習20種標準胺基酸：結構圖、中英文名稱、單/三字母縮寫、等電點pI、滴定解離常數pKa、生化特性與課堂必考速記口訣。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top App Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="brand">
+        <div class="brand-icon">🧬</div>
+        <div class="brand-text">
+          <h1>20種胺基酸生化互動學習系統</h1>
+          <p>結構圖 · 中英文名 · 三字母/單字母縮寫 · 生化分類 · 必需性 · 課堂重點</p>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="nav-tabs">
+        <button class="nav-tab-btn active" data-tab="gallery">
+          <span>🗂️</span> 圖鑑總覽
+        </button>
+        <button class="nav-tab-btn" data-tab="guide">
+          <span>💡</span> 速記通關教學
+        </button>
+        <button class="nav-tab-btn" data-tab="flashcards">
+          <span>🎴</span> 記憶翻牌
+        </button>
+        <button class="nav-tab-btn" data-tab="quiz">
+          <span>📝</span> 實戰測驗
+        </button>
+        <button class="nav-tab-btn" data-tab="compare">
+          <span>⚖️</span> 結構對比
+        </button>
+        <button class="nav-tab-btn" data-tab="cheatsheet">
+          <span>📋</span> 速記精華表
+        </button>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <button id="audioToggleBtn" class="icon-btn" title="開啟/關閉音效">🔔</button>
+        <button id="themeToggleBtn" class="icon-btn" title="切換深淺模式">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- View 1: Gallery & Explorer -->
+    <section id="gallerySection" class="view-section">
+      <!-- Filter & Controls Toolbar -->
+      <div class="toolbar-section">
+        <div class="search-row">
+          <div class="search-input-wrapper">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" class="search-input" placeholder="搜尋中文名、英文名、代碼 (如 Phe / F)、化學式或考點 (如 雙硫鍵、咪唑環、BCAA)...">
+          </div>
+          <div class="view-options">
+            <label class="toggle-switch-label">
+              <input type="checkbox" id="highlightRGroupToggle" checked>
+              <span>側鏈 (R基) 色彩高亮強調</span>
+            </label>
+            <span id="resultCount" style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">共顯示 20 種胺基酸</span>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="category-filter-bar" id="categoryFilters">
+          <button class="filter-btn active" data-category="all">全部 (20)</button>
+          <button class="filter-btn" data-category="nonpolar">
+            <span style="color: #10b981;">●</span> 非極性脂肪族 (7)
+          </button>
+          <button class="filter-btn" data-category="aromatic">
+            <span style="color: #8b5cf6;">●</span> 芳香族 (3)
+          </button>
+          <button class="filter-btn" data-category="polar_uncharged">
+            <span style="color: #06b6d4;">●</span> 極性不帶電 (5)
+          </button>
+          <button class="filter-btn" data-category="positive">
+            <span style="color: #3b82f6;">●</span> 帶正電/鹼性 (3)
+          </button>
+          <button class="filter-btn" data-category="negative">
+            <span style="color: #ef4444;">●</span> 帶負電/酸性 (2)
+          </button>
+        </div>
+
+        <!-- Quick Tags -->
+        <div class="quick-tags-bar" id="quickTags">
+          <span class="quick-tag-label">生化特性快捷標籤：</span>
+          <button class="tag-btn" data-tag="essential">⭐ 必需胺基酸 (9+1)</button>
+          <button class="tag-btn" data-tag="bcaa">🔀 支鏈胺基酸 BCAA (3)</button>
+          <button class="tag-btn" data-tag="sulfur">🟡 含硫胺基酸 (2)</button>
+          <button class="tag-btn" data-tag="hydroxyl">💧 含羥基 (3)</button>
+          <button class="tag-btn" data-tag="chiral2">🔄 雙手性中心 (2)</button>
+        </div>
+      </div>
+
+      <!-- Amino Grid -->
+      <div id="aminoGrid" class="amino-grid">
+        <!-- Dynamically rendered via app.js -->
+      </div>
+    </section>
+
+    <!-- View: Fast Learning Guide & Tutorial -->
+    <section id="guideSection" class="view-section" style="display: none;">
+      <div class="guide-container">
+        
+        <!-- Hero Header -->
+        <div class="guide-hero">
+          <h2>🎯 20種胺基酸 15分鐘極速通關指南</h2>
+          <p>
+            拒絕死記硬背！生化學霸與醫學生的速記秘訣：<br>
+            <strong>「先定主鏈 ➔ 分成5大家族 ➔ 結構演化樹連鎖記憶 ➔ 破解9個特殊單字母 ➔ 秒殺10大陷阱題」</strong>。
+          </p>
+        </div>
+
+        <!-- Step 1: Backbone -->
+        <div class="guide-step-card">
+          <div class="guide-step-header">
+            <span class="guide-step-pill">第一步</span>
+            <h3 class="guide-step-title">建立「共通骨架」基準（30秒立足）</h3>
+          </div>
+          <div class="backbone-layout">
+            <div class="backbone-visual">
+              <div style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 0.5rem;">天然 L-型標準投影</div>
+              <div style="font-weight: 700;">COO⁻ <span style="font-size: 0.8rem; color: var(--text-muted);">(羧基，頂端)</span></div>
+              <div style="margin: 0.2rem 0;">│</div>
+              <div>⁺H₃N ── <strong>Cα</strong> ── H <span style="font-size: 0.8rem; color: var(--text-muted);">(L型: 氨基在左)</span></div>
+              <div style="margin: 0.2rem 0;">│</div>
+              <div><span class="hl-r">R</span> <span style="font-size: 0.8rem; color: #ef4444; font-weight: 700;">(側鏈：只有這裡在變！)</span></div>
+            </div>
+            <div>
+              <div class="exam-notes-box" style="margin-bottom: 0.75rem;">
+                <h4>⭐ 課堂必考黃金定律：主軸 L-form 空間排布絕不能畫錯！</h4>
+                <p style="font-size: 0.85rem; color: #92400e; line-height: 1.6;">
+                  除了脯胺酸（Proline）以外，<strong>19 種胺基酸的骨架完全一模一樣</strong>！<br>
+                  背誦時<strong>不要重複看骨架</strong>，只要專注看<strong>「R 側鏈」是如何變化的</strong>，學習負擔瞬間減輕 80%！
+                </p>
+              </div>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">
+                💡 點擊下方任何胺基酸標籤，即可立即彈出 <strong>3D 旋轉球棍模型與完整解離常數</strong> 進行觀察！
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: 5 Families -->
+        <div class="guide-step-card">
+          <div class="guide-step-header">
+            <span class="guide-step-pill">第二步</span>
+            <h3 class="guide-step-title">5 大家族「結構演化樹」連鎖記憶法</h3>
+          </div>
+
+          <!-- Family 1: Nonpolar -->
+          <div class="family-box" style="--fam-color: #10b981;">
+            <div class="family-header">
+              <span class="family-title">🟢 家族 1：非極性脂肪族 (7種) ——「碳鏈疊加法」</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">全部由純碳氫烷基組成，疏水性強</span>
+            </div>
+            <p style="font-size: 0.85rem; line-height: 1.5; color: var(--text-main);">
+              <strong>演化脈絡：</strong>光禿禿的 <strong>Gly</strong> (-H) ➔ 戴一個小帽子 <strong>Ala</strong> (-CH3) ➔ 分叉像 V 的 <strong>Val</strong> (-CH(CH3)2) ➔ 多了一條長腿 Leg 的 <strong>Leu</strong> (-CH2-CH(CH3)2) ➔ 分岔搬到旁邊的雙手性異構體 <strong>Ile</strong> ➔ 起跑線含硫醚鍵的 <strong>Met</strong> ➔ 自己把主鏈銬起來成環的 <strong>Pro</strong>！
+            </p>
+            <div class="family-chips-wrap">
+              <button class="guide-aa-chip" data-id="gly" title="點擊檢視 3D 結構">
+                <span class="code-box">G</span>
+                <span>甘胺酸 (Gly)</span>
+                <code style="color: #10b981;">-H</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[唯一無手性]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="ala" title="點擊檢視 3D 結構">
+                <span class="code-box">A</span>
+                <span>丙胺酸 (Ala)</span>
+                <code style="color: #10b981;">-CH3</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[α-螺旋最愛]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="val" title="點擊檢視 3D 結構">
+                <span class="code-box">V</span>
+                <span>纈胺酸 (Val)</span>
+                <code style="color: #10b981;">-CH(CH3)2</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[分支像V / BCAA]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="leu" title="點擊檢視 3D 結構">
+                <span class="code-box">L</span>
+                <span>白胺酸 (Leu)</span>
+                <code style="color: #10b981;">-CH2-CH(CH3)2</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[純生酮 / 伸長腿]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="ile" title="點擊檢視 3D 結構">
+                <span class="code-box">I</span>
+                <span>異白胺酸 (Ile)</span>
+                <code style="color: #10b981;">-CH(CH3)CH2CH3</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[雙手性中心]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="met" title="點擊檢視 3D 結構">
+                <span class="code-box">M</span>
+                <span>甲硫胺酸 (Met)</span>
+                <code style="color: #10b981;">-CH2CH2-S-CH3</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[起始密碼AUG]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="pro" title="點擊檢視 3D 結構">
+                <span class="code-box">P</span>
+                <span>脯胺酸 (Pro)</span>
+                <code style="color: #10b981;">吡咯烷五圓環</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[破壞螺旋/亞胺酸]</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Family 2: Aromatic -->
+          <div class="family-box" style="--fam-color: #8b5cf6;">
+            <div class="family-header">
+              <span class="family-title">🟣 家族 2：芳香族 (3種) ——「苯環演化法」</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">紫外線 280 nm 測量蛋白質濃度的主角</span>
+            </div>
+            <p style="font-size: 0.85rem; line-height: 1.5; color: var(--text-main);">
+              <strong>演化脈絡：</strong>Alanine 的甲基接上大苯環變成 <strong>Phe</strong> ➔ 苯環對位戳一個羥基 (-OH) 變成具解離能力的 <strong>Tyr</strong> ➔ 雙環超大怪獸（形狀像字母 W）是 280nm 吸光最強的 <strong>Trp</strong>！
+            </p>
+            <div class="family-chips-wrap">
+              <button class="guide-aa-chip" data-id="phe" title="點擊檢視 3D 結構">
+                <span class="code-box">F</span>
+                <span>苯丙胺酸 (Phe)</span>
+                <code style="color: #8b5cf6;">-CH2-苯環</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[257nm吸收 / PKU]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="tyr" title="點擊檢視 3D 結構">
+                <span class="code-box">Y</span>
+                <span>酪胺酸 (Tyr)</span>
+                <code style="color: #8b5cf6;">-CH2-苯酚(-OH)</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[pKR 10.07 / 274nm]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="trp" title="點擊檢視 3D 結構">
+                <span class="code-box">W</span>
+                <span>色胺酸 (Trp)</span>
+                <code style="color: #8b5cf6;">-CH2-吲哚雙環</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[分子量最大 / 280nm最強]</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Family 3: Polar Uncharged -->
+          <div class="family-box" style="--fam-color: #06b6d4;">
+            <div class="family-header">
+              <span class="family-title">🔵 家族 3：極性不帶電 (5種) ——「官能基雙胞胎」</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">水溶性親水基團，生理 pH 淨電荷為 0</span>
+            </div>
+            <p style="font-size: 0.85rem; line-height: 1.5; color: var(--text-main);">
+              <strong>兩兩配對法：</strong>一級醇 <strong>Ser</strong> 搭配二級醇雙手性的 <strong>Thr</strong>；Ser 把氧換成硫就是能打雙硫鍵的 <strong>Cys</strong>；一節碳的醯胺是 <strong>Asn</strong>，兩節碳的長醯胺是無毒運氨的 <strong>Gln</strong>！
+            </p>
+            <div class="family-chips-wrap">
+              <button class="guide-aa-chip" data-id="ser" title="點擊檢視 3D 結構">
+                <span class="code-box">S</span>
+                <span>絲胺酸 (Ser)</span>
+                <code style="color: #06b6d4;">-CH2-OH</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[催化三聯體/磷酸化]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="thr" title="點擊檢視 3D 結構">
+                <span class="code-box">T</span>
+                <span>酥胺酸 (Thr)</span>
+                <code style="color: #06b6d4;">-CH(OH)-CH3</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[雙手性中心 / 必需]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="cys" title="點擊檢視 3D 結構">
+                <span class="code-box">C</span>
+                <span>半胱胺酸 (Cys)</span>
+                <code style="color: #06b6d4;">-CH2-SH</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[雙硫鍵 Cystine / 唯一 (R)]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="asn" title="點擊檢視 3D 結構">
+                <span class="code-box">N</span>
+                <span>天門冬醯胺 (Asn)</span>
+                <code style="color: #06b6d4;">-CH2-CONH2</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[N-醣基化位點]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="gln" title="點擊檢視 3D 結構">
+                <span class="code-box">Q</span>
+                <span>麩醯胺酸 (Gln)</span>
+                <code style="color: #06b6d4;">-(CH2)2-CONH2</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[血液中最多/無毒運氨]</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Family 4: Positive / Basic -->
+          <div class="family-box" style="--fam-color: #3b82f6;">
+            <div class="family-header">
+              <span class="family-title">🔷 家族 4：帶正電 / 鹼性 (3種) ——「數氮法」 (pH 7.4 淨電荷 +1)</span>
+              <span style="font-size: 0.8rem; color: #1e40af; font-weight: 700;">口訣：基因「好 (H) 可 (K) 愛 (R)」</span>
+            </div>
+            <p style="font-size: 0.85rem; line-height: 1.5; color: var(--text-main);">
+              <strong>數側鏈氮原子法：</strong>His 側鏈有 <strong>2 個 N</strong>（咪唑環，pKR 6.0 最佳生理緩衝）；Lys 側鏈 4 個碳末端有 <strong>1 個 N</strong>（純生酮）；Arg 側鏈胍基有 <strong>3 個 N</strong>（pKR 12.48 鹼性大魔王）！
+            </p>
+            <div class="family-chips-wrap">
+              <button class="guide-aa-chip" data-id="his" title="點擊檢視 3D 結構">
+                <span class="code-box">H</span>
+                <span>組胺酸 (His)</span>
+                <code style="color: #3b82f6;">咪唑環 (2個N)</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[pKR 6.0 生理緩衝/血紅素配位]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="lys" title="點擊檢視 3D 結構">
+                <span class="code-box">K</span>
+                <span>離胺酸 (Lys)</span>
+                <code style="color: #3b82f6;">-(CH2)4-NH3+ (1個N)</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[純生酮/組蛋白乙醯化]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="arg" title="點擊檢視 3D 結構">
+                <span class="code-box">R</span>
+                <span>精胺酸 (Arg)</span>
+                <code style="color: #3b82f6;">胍基 (3個N)</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[鹼性最強 pKR 12.48 / 尿素循環]</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Family 5: Negative / Acidic -->
+          <div class="family-box" style="--fam-color: #ef4444;">
+            <div class="family-header">
+              <span class="family-title">🔴 家族 5：帶負電 / 酸性 (2種) ——「數碳法」 (pH 7.4 淨電荷 -1)</span>
+              <span style="font-size: 0.8rem; color: #b91c1c; font-weight: 700;">口訣：「酸的死 (D) 鵝 (E)」</span>
+            </div>
+            <p style="font-size: 0.85rem; line-height: 1.5; color: var(--text-main);">
+              <strong>數總碳數法：</strong><strong>Asp (D)</strong> 骨架 3 碳 + 側鏈 1 碳 = <strong>總共 4 個碳</strong>（β-羧基）；<strong>Glu (E)</strong> 比 Asp 多一個 -CH2- = <strong>總共 5 個碳</strong>（γ-羧基，味精 MSG）！
+            </p>
+            <div class="family-chips-wrap">
+              <button class="guide-aa-chip" data-id="asp" title="點擊檢視 3D 結構">
+                <span class="code-box">D</span>
+                <span>天門冬胺酸 (Asp)</span>
+                <code style="color: #ef4444;">4個碳 (-CH2-COO-)</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[pKR 3.65 / 蘋果酸穿梭]</span>
+              </button>
+              <button class="guide-aa-chip" data-id="glu" title="點擊檢視 3D 結構">
+                <span class="code-box">E</span>
+                <span>麩胺酸 (Glu)</span>
+                <code style="color: #ef4444;">5個碳 (-(CH2)2-COO-)</code>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">[pKR 4.25 / 興奮性遞質 / 味精]</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Step 3: Special 9 Letters -->
+        <div class="guide-step-card">
+          <div class="guide-step-header">
+            <span class="guide-step-pill">第三步</span>
+            <h3 class="guide-step-title">9 個非首字母「特殊單字母」諧音秒殺法</h3>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
+            有 11 個單字母縮寫是開頭字母直接對應（G, A, V, L, I, P, M, S, T, C, H）。<br>
+            考試最愛考剩下的 <strong>9 個特殊代碼</strong>，用下方口訣點擊快速檢視：
+          </p>
+
+          <div class="special-codes-grid">
+            <div class="special-code-card" data-id="phe" style="--code-color: #8b5cf6;">
+              <div class="big-letter">F</div>
+              <div class="code-detail">
+                <h4>F ➔ Fenylalanine (苯丙胺酸)</h4>
+                <p>Phenylalanine 開頭發音就是「F」！P 已被 Proline 拿走，所以用諧音 F 代替。</p>
+              </div>
+            </div>
+
+            <div class="special-code-card" data-id="tyr" style="--code-color: #8b5cf6;">
+              <div class="big-letter">Y</div>
+              <div class="code-detail">
+                <h4>Y ➔ tYrosine (酪胺酸)</h4>
+                <p>Tyrosine 的第二個重音字母就是「Y」！T 已被 Threonine 使用。</p>
+              </div>
+            </div>
+
+            <div class="special-code-card" data-id="trp" style="--code-color: #8b5cf6;">
+              <div class="big-letter">W</div>
+              <div class="code-detail">
+                <h4>W ➔ tWiptophan (色胺酸)</h4>
+                <p>巨大吲哚雙環，兩個環拼起來的形狀就是「W」！發音可幽默念作 tWiptophan。</p>
+              </div>
+            </div>
+
+            <div class="special-code-card" data-id="asp" style="--code-color: #ef4444;">
+              <div class="big-letter">D</div>
+              <div class="code-detail">
+                <h4>D ➔ asparDate (天門冬胺酸)</h4>
+                <p>Aspartate 諧音念「asparDate」，字尾重音發 D！字母順序第一位酸性。</p>
+              </div>
+            </div>
+
+            <div class="special-code-card" data-id="glu" style="--code-color: #ef4444;">
+              <div class="big-letter">E</div>
+              <div class="code-detail">
+                <h4>E ➔ glutEmate (麩胺酸)</h4>
+                <p>Glutamate 發音包含 E，排在 D 後面的酸性字母就是「E」！</p>
+              </div>
+            </div>
+
+            <div class="special-code-card" data-id="asn" style="--code-color: #06b6d4;">
+              <div class="big-letter">N</div>
+              <div class="code-detail">
+                <h4>N ➔ asparagiNe (天門冬醯胺)</h4>
+                <p>Asparagine 字尾發清晰的「N」音！區別於天門冬酸的 D。</p>
+              </div>
+            </div>
+
+            <div class="special-code-card" data-id="gln" style="--code-color: #06b6d4;">
+              <div class="big-letter">Q</div>
+              <div class="code-detail">
+                <h4>Q ➔ Q-tamine (麩醯胺酸)</h4>
+                <p>Glutamine 諧音就念「Q-tamine」！可愛好記。</p>
+              </div>
+            </div>
+
+            <div class="special-code-card" data-id="lys" style="--code-color: #3b82f6;">
+              <div class="big-letter">K</div>
+              <div class="code-detail">
+                <h4>K ➔ Before L (離胺酸)</h4>
+                <p>L 已被 Leucine 拿走，英文字母表中緊挨在 L 前面的字母就是「K」！</p>
+              </div>
+            </div>
+
+            <div class="special-code-card" data-id="arg" style="--code-color: #3b82f6;">
+              <div class="big-letter">R</div>
+              <div class="code-detail">
+                <h4>R ➔ aRginine (精胺酸)</h4>
+                <p>Arginine 發音加重捲舌音「R」，A 已被 Alanine 拿走。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 4: 10 Exam Traps -->
+        <div class="guide-step-card">
+          <div class="guide-step-header">
+            <span class="guide-step-pill">第四步</span>
+            <h3 class="guide-step-title">考試必考「十大黃金陷阱題」（點擊看解答）</h3>
+          </div>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">
+            考試最愛考的例外與特例！點擊各題即可展開查看解答與秒殺關鍵：
+          </p>
+
+          <div class="trap-list" id="trapAccordionList">
+            <div class="trap-item">
+              <div class="trap-header">
+                <div class="trap-q">
+                  <span class="trap-num">1</span>
+                  <span>唯一「無光學活性（無手性碳）」的胺基酸是誰？</span>
+                </div>
+                <span class="trap-indicator">▼</span>
+              </div>
+              <div class="trap-body">
+                <strong>答案：甘胺酸 (Glycine, Gly / G)</strong><br>
+                💡 <strong>考點：</strong>其側鏈只有一個氫原子（-H），Cα 連接了兩個相同的氫原子，因此沒有對稱中心（Achiral），在偏光鏡下無旋光度！
+              </div>
+            </div>
+
+            <div class="trap-item">
+              <div class="trap-header">
+                <div class="trap-q">
+                  <span class="trap-num">2</span>
+                  <span>哪兩種胺基酸各擁有「兩個手性中心（立體中心）」？</span>
+                </div>
+                <span class="trap-indicator">▼</span>
+              </div>
+              <div class="trap-body">
+                <strong>答案：異白胺酸 (Ile / I) 與 酥胺酸 (Thr / T)</strong><br>
+                💡 <strong>考點：</strong>這兩種的側鏈 β-碳亦連接了四個不同基團，因此除了 Cα 外，Cβ 也是手性碳，共有 2 個立體中心（4 種非對映異構體）！
+              </div>
+            </div>
+
+            <div class="trap-item">
+              <div class="trap-header">
+                <div class="trap-q">
+                  <span class="trap-num">3</span>
+                  <span>天然 L-胺基酸在 CIP 系統中唯一的 (R) 構型是誰？</span>
+                </div>
+                <span class="trap-indicator">▼</span>
+              </div>
+              <div class="trap-body">
+                <strong>答案：半胱胺酸 (Cysteine, Cys / C)</strong><br>
+                💡 <strong>考點：</strong>天然 L-胺基酸幾乎全為 (S) 構型。但 L-Cys 側鏈含硫（原子序 S=16 > O=8），導致 -CH2SH 優先級高於 -COOH，按 CIP 規則被判定為 (R) 構型！
+              </div>
+            </div>
+
+            <div class="trap-item">
+              <div class="trap-header">
+                <div class="trap-q">
+                  <span class="trap-num">4</span>
+                  <span>唯一側鏈與主鏈成環的「亞胺酸」、破壞 α-螺旋的是誰？</span>
+                </div>
+                <span class="trap-indicator">▼</span>
+              </div>
+              <div class="trap-body">
+                <strong>答案：脯胺酸 (Proline, Pro / P)</strong><br>
+                💡 <strong>考點：</strong>五圓吡咯烷環限制了主鏈 N-Cα 旋轉角度，是「α-螺旋破壞者 (Helix Breaker)」，常出現在 β-轉折（β-turn）處；形成肽鍵後無游離 N-H 提供氫鍵供體。
+              </div>
+            </div>
+
+            <div class="trap-item">
+              <div class="trap-header">
+                <div class="trap-q">
+                  <span class="trap-num">5</span>
+                  <span>形成「雙硫鍵」穩定蛋白質空間結構的是誰？</span>
+                </div>
+                <span class="trap-indicator">▼</span>
+              </div>
+              <div class="trap-body">
+                <strong>答案：半胱胺酸 (Cys) 氧化形成 胱胺酸 (Cystine)</strong><br>
+                💡 <strong>考點：</strong>兩個 Cys 的側鏈巰基（-SH）在氧化條件下脫氫，共價結合成二硫鍵（-S-S-），生成 Cystine，對分泌型蛋白質（抗體、胰島素）的三級/四級結構至關重要！
+              </div>
+            </div>
+
+            <div class="trap-item">
+              <div class="trap-header">
+                <div class="trap-q">
+                  <span class="trap-num">6</span>
+                  <span>紫外光 280 nm 吸光度定量蛋白質的主角順序？</span>
+                </div>
+                <span class="trap-indicator">▼</span>
+              </div>
+              <div class="trap-body">
+                <strong>答案：色胺酸 (Trp, W) > 酪胺酸 (Tyr, Y) >> 苯丙胺酸 (Phe, F)</strong><br>
+                💡 <strong>考點：</strong>Trp 雙環吲哚共軛系統消光係數最大（ε ≈ 5500 M⁻¹cm⁻¹），是蛋白質 A280 法吸光度的最主要貢獻者；Phe 在 280nm 幾乎不吸收（其吸收峰在 257nm）。
+              </div>
+            </div>
+
+            <div class="trap-item">
+              <div class="trap-header">
+                <div class="trap-q">
+                  <span class="trap-num">7</span>
+                  <span>人體生理 pH 7.4 下最佳的酵素活性酸鹼緩衝劑是誰？</span>
+                </div>
+                <span class="trap-indicator">▼</span>
+              </div>
+              <div class="trap-body">
+                <strong>答案：組胺酸 (Histidine, His / H)</strong><br>
+                💡 <strong>考點：</strong>側鏈咪唑環的 pKR = 6.00，在生理 pH (7.4) 下，解離態與質子化態比例約為 4:1，既能作為質子供體也能作為質子受體，是酵素催化三聯體最完美的質子穿梭載體！
+              </div>
+            </div>
+
+            <div class="trap-item">
+              <div class="trap-header">
+                <div class="trap-q">
+                  <span class="trap-num">8</span>
+                  <span>20種中「唯二純生酮（Ketogenic Only）」的胺基酸是誰？</span>
+                </div>
+                <span class="trap-indicator">▼</span>
+              </div>
+              <div class="trap-body">
+                <strong>答案：白胺酸 (Leu / L) 與 離胺酸 (Lys / K)</strong><br>
+                💡 <strong>口訣：</strong>「純生酮好 <strong>L-K</strong>（累客）」！兩者代謝只生成乙醯輔酶A或乙醯乙酸，完全無法淨合成葡萄糖。
+              </div>
+            </div>
+
+            <div class="trap-item">
+              <div class="trap-header">
+                <div class="trap-q">
+                  <span class="trap-num">9</span>
+                  <span>人體必需胺基酸（Essential Amino Acids）的經典口訣？</span>
+                </div>
+                <span class="trap-indicator">▼</span>
+              </div>
+              <div class="trap-body">
+                <strong>答案：PVT TIM HaLL（笨老李攜帶一兩本單色書）</strong><br>
+                💡 <strong>包含：</strong>Phe, Val, Thr, Trp, Ile, Met, His, Leu, Lys（幼童成長期半必需需加上 Arg）。
+              </div>
+            </div>
+
+            <div class="trap-item">
+              <div class="trap-header">
+                <div class="trap-q">
+                  <span class="trap-num">10</span>
+                  <span>鐮刀型紅血球貧血症是哪一個胺基酸發生突變？</span>
+                </div>
+                <span class="trap-indicator">▼</span>
+              </div>
+              <div class="trap-body">
+                <strong>答案：血紅蛋白 β 鏈第 6 位的 麩胺酸 (Glu, E) 突變為 纈胺酸 (Val, V)</strong><br>
+                💡 <strong>考點：</strong>由表面親水帶負電的 Glu 突變成疏水脂肪族的 Val，使去氧血紅素在分子表面暴露疏水黏性斑塊，相互聚合形成長纖維使紅血球變形破裂！
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Footer -->
+        <div class="guide-action-footer">
+          <h4 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem;">已經掌握了速記秘訣？現在就來實戰演練！</h4>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.25rem;">
+            趁熱打鐵，切換到翻牌模式加深記憶，或是直接來一場 10 題實戰測驗！
+          </p>
+          <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+            <button id="guideGoFlashcardsBtn" class="action-btn btn-master">
+              🎴 前往單詞記憶翻牌
+            </button>
+            <button id="guideGoQuizBtn" class="action-btn" style="background: var(--primary); color: white;">
+              📝 立即挑戰實戰測驗
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <section id="flashcardsSection" class="view-section" style="display: none;">
+      <div class="flashcards-container">
+        <div class="flashcard-toolbar">
+          <div class="flashcard-progress-wrap">
+            <div class="progress-text">
+              <span id="flashProgressText">已掌握: 0 / 20 (0%)</span>
+              <span style="color: var(--text-muted);">記憶背誦進度</span>
+            </div>
+            <div class="progress-track">
+              <div id="flashProgressBar" class="progress-bar-fill" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 0.5rem; align-items: center;">
+            <select id="flashcardModeSelect" class="search-input" style="padding: 0.4rem 0.75rem; border-radius: 8px;">
+              <option value="struct_to_name">看結構圖 ➔ 猜名稱與代碼</option>
+              <option value="code_to_all">看單字母 ➔ 猜結構與名稱</option>
+              <option value="traits_to_name">看考點特徵 ➔ 猜胺基酸</option>
+            </select>
+            <button id="shuffleCardsBtn" class="icon-btn" title="隨機打亂卡片" style="width: auto; padding: 0.4rem 0.75rem; font-size: 0.85rem; font-weight: 600;">
+              🔀 打亂順序
+            </button>
+          </div>
+        </div>
+
+        <!-- 3D Flipping Card Scene -->
+        <div class="card-scene">
+          <div id="flashcardInner" class="flip-card-inner">
+            <div id="flashcardFront" class="card-face card-face-front">
+              <!-- Dynamically rendered -->
+            </div>
+            <div id="flashcardBack" class="card-face card-face-back">
+              <!-- Dynamically rendered -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flashcard-actions">
+          <button id="btnCardAgain" class="action-btn btn-again">
+            ❌ 還不熟 (稍後再次複習)
+          </button>
+          <button id="btnCardMaster" class="action-btn btn-master">
+            ✅ 已熟記掌握 (標記完成)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 3: Quiz -->
+    <section id="quizSection" class="view-section" style="display: none;">
+      <div class="quiz-container">
+        <div class="quiz-card">
+          <div class="quiz-header">
+            <div style="font-weight: 700; font-size: 1.1rem; color: var(--text-main);">
+              🎯 20種胺基酸實戰測驗挑戰
+            </div>
+            <div style="display: flex; gap: 1rem; font-size: 0.9rem; font-weight: 700;">
+              <span id="quizProgressSpan" style="color: var(--text-muted);">第 1 / 10 題</span>
+              <span id="quizScoreSpan" style="color: var(--primary);">得分: 0</span>
+            </div>
+          </div>
+
+          <div id="quizQuestionBox" class="quiz-question-box">
+            <!-- Dynamically populated -->
+          </div>
+
+          <div id="quizOptionsGrid" class="quiz-options-grid">
+            <!-- Dynamically populated -->
+          </div>
+
+          <div id="quizFeedbackBox" class="quiz-feedback-box">
+            <!-- Dynamically populated -->
+          </div>
+
+          <div style="display: flex; justify-content: flex-end; margin-top: 1.5rem; gap: 0.75rem;">
+            <button id="quizRestartBtn" class="action-btn btn-master" style="display: none;">
+              🔄 重新挑戰新測驗
+            </button>
+            <button id="quizNextBtn" class="action-btn" style="background: var(--primary); color: white;" disabled>
+              下一題 ➔
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 4: Comparison Tool -->
+    <section id="compareSection" class="view-section" style="display: none;">
+      <div class="compare-container">
+        <div class="compare-selector-bar">
+          <div style="flex: 1;">
+            <label style="font-size: 0.75rem; color: var(--text-muted); font-weight: 700; display: block; margin-bottom: 0.25rem;">胺基酸 1</label>
+            <select id="compareSelect1" class="compare-select"></select>
+          </div>
+          <div style="flex: 1;">
+            <label style="font-size: 0.75rem; color: var(--text-muted); font-weight: 700; display: block; margin-bottom: 0.25rem;">胺基酸 2 (對比)</label>
+            <select id="compareSelect2" class="compare-select"></select>
+          </div>
+          <div style="flex: 1;">
+            <label style="font-size: 0.75rem; color: var(--text-muted); font-weight: 700; display: block; margin-bottom: 0.25rem;">胺基酸 3 (對比)</label>
+            <select id="compareSelect3" class="compare-select"></select>
+          </div>
+        </div>
+
+        <div class="compare-columns-grid">
+          <div id="compareCard1" class="compare-card"></div>
+          <div id="compareCard2" class="compare-card"></div>
+          <div id="compareCard3" class="compare-card"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 5: Cheatsheet Summary -->
+    <section id="cheatsheetSection" class="view-section" style="display: none;">
+      <div class="cheatsheet-container">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+          <div>
+            <h2 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 0.25rem;">📋 20種胺基酸生化速記總表</h2>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">考前必背核心數值 · 結構對照 · 滴定解離常數 · 記憶口訣</p>
+          </div>
+          <button id="printCheatsheetBtn" class="action-btn" style="background: var(--bg-primary); border: 1px solid var(--border-subtle); color: var(--text-main);">
+            🖨️ 列印 / 另存為 PDF
+          </button>
+        </div>
+
+        <!-- Mnemonic Highlights Banner -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 1.5rem;">
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 1rem;">
+            <h4 style="color: #1e40af; font-size: 0.95rem; font-weight: 700; margin-bottom: 0.35rem;">
+              ⭐ 必需胺基酸記憶口訣 (Essential)
+            </h4>
+            <p style="font-size: 0.85rem; color: #1e3a8a; line-height: 1.5;">
+              <strong>PVT TIM HaLL</strong> (笨老李攜帶一兩本單色書)<br>
+              <strong>P</strong>he, <strong>V</strong>al, <strong>T</strong>hr, <strong>T</strong>rp, <strong>I</strong>le, <strong>M</strong>et, <strong>H</strong>is, <strong>L</strong>eu, <strong>L</strong>ys (成長期需加 <strong>A</strong>rg)
+            </p>
+          </div>
+
+          <div style="background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 1rem;">
+            <h4 style="color: #166534; font-size: 0.95rem; font-weight: 700; margin-bottom: 0.35rem;">
+              ⚡ 帶電性與酸鹼速記 (HKR & DE)
+            </h4>
+            <p style="font-size: 0.85rem; color: #14532d; line-height: 1.5;">
+              <strong>正電鹼性 (HKR)</strong>：His(2個N), Lys(4個C 1個N), Arg(胍基 3個N)<br>
+              <strong>負電酸性 (DE)</strong>：Asp(4碳 β-COOH), Glu(5碳 γ-COOH)
+            </p>
+          </div>
+
+          <div style="background: #faf5ff; border: 1px solid #e9d5ff; border-radius: 8px; padding: 1rem;">
+            <h4 style="color: #6b21a8; font-size: 0.95rem; font-weight: 700; margin-bottom: 0.35rem;">
+              ✨ 單字母不直覺 9 個特例
+            </h4>
+            <p style="font-size: 0.825rem; color: #581c87; line-height: 1.4;">
+              <strong>F</strong>: Fenylalanine | <strong>Y</strong>: tYrosine | <strong>W</strong>: tWiptophan(雙環)<br>
+              <strong>K</strong>: Lysine(L前面) | <strong>R</strong>: aRginine | <strong>D</strong>: asparDate<br>
+              <strong>E</strong>: glutEmate | <strong>N</strong>: asparagiNe | <strong>Q</strong>: Q-tamine
+            </p>
+          </div>
+        </div>
+
+        <!-- Comprehensive Table -->
+        <div class="cheatsheet-table-wrap">
+          <table class="cheatsheet-table">
+            <thead>
+              <tr>
+                <th>結構圖</th>
+                <th>中英文名稱</th>
+                <th>單字母</th>
+                <th>三字母</th>
+                <th>側鏈 (R)</th>
+                <th>生化分類</th>
+                <th>必需性</th>
+                <th>等電點 pI</th>
+                <th>pK₁ (-COOH)</th>
+                <th>pK₂ (-NH₃⁺)</th>
+                <th>pK_R (側鏈)</th>
+                <th>特點與速記聯想</th>
+              </tr>
+            </thead>
+            <tbody id="cheatsheetTbody">
+              <!-- Dynamically populated via app.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Detailed Amino Acid Modal -->
+  <div id="detailModal" class="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <div>
+            <h2 id="modalTitle" style="font-size: 1.4rem; font-weight: 800; color: var(--text-main);"></h2>
+            <p id="modalSubtitle" style="font-size: 0.85rem; color: var(--text-muted);"></p>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 0.5rem;">
+          <button id="prevAminoBtn" class="icon-btn" title="上一個胺基酸 (方向鍵左)">◀</button>
+          <button id="nextAminoBtn" class="icon-btn" title="下一個胺基酸 (方向鍵右)">▶</button>
+          <button id="modalCloseBtn" class="modal-close-btn" title="關閉視窗 (Esc)">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <!-- Top Tags & Badges -->
+        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 1.25rem;">
+          <div style="display: flex; align-items: center; gap: 0.5rem;">
+            <span id="modalBadge1" class="code-1" style="width: 36px; height: 36px; font-size: 1.25rem;"></span>
+            <span id="modalBadge3" class="code-3" style="font-size: 1rem; padding: 0.35rem 0.6rem;"></span>
+            <span id="modalCategoryPill" class="category-pill"></span>
+          </div>
+          <span id="modalEssentialTag" class="essential-tag" style="font-size: 0.85rem; padding: 0.25rem 0.6rem;"></span>
+        </div>
+
+        <!-- 2-Column Grid: Visual + Properties -->
+        <div class="modal-grid-2col">
+          <!-- Left: Structure Viewer -->
+          <div class="structure-panel">
+            <div class="structure-panel-header">
+              <span style="font-size: 0.85rem; font-weight: 700; color: var(--text-main);">立體與平面結構視圖</span>
+              <div class="viewer-toggle-group">
+                <button id="viewerTab2d" class="viewer-tab-btn active">2D 結構式</button>
+                <button id="viewerTab3d" class="viewer-tab-btn">3D 球棍模型</button>
+              </div>
+            </div>
+
+            <div class="structure-canvas-box">
+              <div id="modal2dBox" style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+                <!-- 2D SVG inserted here -->
+              </div>
+              <div id="modal3dBox" style="width: 100%; height: 100%; display: none;">
+                <canvas id="mol3dCanvas"></canvas>
+              </div>
+            </div>
+
+            <!-- 3D Controls -->
+            <div class="canvas-controls-hint">
+              <button id="toggleAutoRotateBtn" class="tag-btn">⏸️ 停止旋轉</button>
+              <button id="resetView3dBtn" class="tag-btn">🎯 重置視角</button>
+              <span>🖱️ 滑鼠拖曳旋轉 · 滾輪縮放</span>
+            </div>
+          </div>
+
+          <!-- Right: Quantitative & Physical Constants -->
+          <div>
+            <div class="info-section">
+              <div class="info-section-title">
+                <span>⚡ 酸鹼解離常數與滴定指標</span>
+              </div>
+              <div class="pka-grid">
+                <div class="pka-card">
+                  <div class="pka-label">等電點 (pI)</div>
+                  <div id="modalPI" class="pka-val"></div>
+                </div>
+                <div class="pka-card">
+                  <div class="pka-label">pK₁ (-COOH)</div>
+                  <div id="modalPK1" class="pka-val"></div>
+                </div>
+                <div class="pka-card">
+                  <div class="pka-label">pK₂ (-NH₃⁺)</div>
+                  <div id="modalPK2" class="pka-val"></div>
+                </div>
+                <div class="pka-card">
+                  <div class="pka-label">pK_R (側鏈)</div>
+                  <div id="modalPKR" class="pka-val"></div>
+                </div>
+                <div class="pka-card">
+                  <div class="pka-label">pH 7.4 淨電荷</div>
+                  <div id="modalNetCharge" class="pka-val"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-section">
+              <div class="info-section-title">
+                <span>🧪 分子基本屬性</span>
+              </div>
+              <div style="background: var(--bg-primary); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 0.75rem 1rem; font-size: 0.85rem; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem;">
+                <div>分子量: <strong id="modalMw"></strong></div>
+                <div>分子式: <strong id="modalFormula"></strong></div>
+                <div>側鏈化學式: <code id="modalSideFormula" style="font-weight: 700; color: var(--primary);"></code></div>
+                <div>立體中心數: <strong id="modalChiral"></strong></div>
+                <div style="grid-column: 1/-1;">側鏈特徵: <strong id="modalSideGroup"></strong></div>
+                <div style="grid-column: 1/-1;">紫外吸收: <span id="modalAbsorption" style="color: var(--text-muted);"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Class Exam Notes (Crucial Notes from Student's PDF) -->
+        <div class="exam-notes-box">
+          <h4>
+            <span>⭐</span> 課堂講義筆記與生化必考重點 (High Exam Yield)
+          </h4>
+          <ul id="modalExamNotesList" class="exam-notes-list">
+            <!-- Dynamically populated -->
+          </ul>
+        </div>
+
+        <!-- Mnemonics & Biological Roles -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div class="mnemonic-box">
+            <h4>💡 記憶聯想與代碼速記</h4>
+            <div style="font-size: 0.85rem; line-height: 1.5; color: var(--text-muted); margin-bottom: 0.5rem;">
+              <strong style="color: var(--text-main);">單字母代碼由來：</strong><br>
+              <span id="modalMnemonicCode"></span>
+            </div>
+            <div style="font-size: 0.85rem; line-height: 1.5; color: var(--text-muted);">
+              <strong style="color: var(--text-main);">結構口訣記憶：</strong><br>
+              <span id="modalMnemonicFormula"></span>
+            </div>
+          </div>
+
+          <div class="mnemonic-box">
+            <h4>🧬 生理功能與代謝角色</h4>
+            <p id="modalFunctions" style="font-size: 0.85rem; line-height: 1.6; color: var(--text-muted);"></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Load Data and App Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
