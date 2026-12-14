@@ -211,9 +211,9 @@ const AMINO_ACIDS_DATA = [
     "mnemonicCode": "A 代表 Alanine。開頭字母 A，最經典的單一甲基側鏈。",
     "mnemonicFormula": "「丙」代表 3 個碳（骨架 2 碳 + 側鏈 1 碳），側鏈為一個甲基 -CH3。",
     "examNotes": [
-      "⭐【螺旋形成王者 (Alpha-helix former)】：Alanine 的甲基側鏈體積適中、無電荷、位阻小，是形成穩定 $\u0007lpha$-螺旋傾向最高的胺基酸！",
+      "⭐【螺旋形成王者 (Alpha-helix former)】：Alanine 的甲基側鏈體積適中、無電荷、位阻小，是形成穩定 α-螺旋傾向最高的胺基酸！",
       "⭐【葡萄糖-丙胺酸循環 (Cahill cycle)】：肌肉劇烈運動產生氨 (NH3) 與丙酮酸，經轉氨酶合成 Ala 運至肝臟，肝臟脫氨重新合成葡萄糖並將氨排入尿素循環。",
-      "⭐【丙胺酸轉氨酶 (ALT/GPT)】：肝功能檢驗核心指標之一，催化 Ala 與 $\u0007lpha$-酮戊二酸的轉氨反應。"
+      "⭐【丙胺酸轉氨酶 (ALT/GPT)】：肝功能檢驗核心指標之一，催化 Ala 與 α-酮戊二酸的轉氨反應。"
     ],
     "functions": "參與能量代謝與氮運輸、維持血糖水平、蛋白質結構核心穩定元件。",
     "tags": [
@@ -436,7 +436,7 @@ const AMINO_ACIDS_DATA = [
     "mnemonicFormula": "V 字母形狀的分支 = 異丙基 -CH(CH3)2。是人體無法自行合成的必需胺基酸。",
     "examNotes": [
       "⭐【支鏈胺基酸 (BCAA)】：與 Leucine、Isoleucine 合稱 BCAA，直接在骨骼肌中代謝供能。",
-      "⭐【鐮刀型紅血球貧血症 (Sickle cell)】：經典分子遺傳病！血紅素 $\beta$ 鏈第 6 位的 Glutamate (E, 親水負電) 突變為 Valine (V, 疏水)，造成去氧血紅素形成疏水黏性斑塊，聚合成纖維並使紅血球變形破裂！",
+      "⭐【鐮刀型紅血球貧血症 (Sickle cell)】：經典分子遺傳病！血紅素 β 鏈第 6 位的 Glutamate (E, 親水負電) 突變為 Valine (V, 疏水)，造成去氧血紅素形成疏水黏性斑塊，聚合成纖維並使紅血球變形破裂！",
       "⭐【強烈疏水核心】：常埋於球狀蛋白質內部，提供疏水驅動力。"
     ],
     "functions": "肌肉組織修復修補、氮平衡調節、支鏈代謝供能。",
@@ -744,7 +744,7 @@ const AMINO_ACIDS_DATA = [
     "mnemonicFormula": "白胺酸側鏈為異丁基，與異白胺酸（Isoleucine）互為同分異構物。",
     "examNotes": [
       "⭐【純生酮胺基酸 (Ketogenic)】：20種中僅有 Leucine (L) 與 Lysine (K) 是「純生酮」胺基酸，代謝產物只能生成乙醯輔酶A或乙醯乙酸，無法淨合成葡萄糖！",
-      "⭐【白胺酸拉鍊 (Leucine Zipper)】：轉錄因子中常見的蛋白質二聚化結構域，每隔 7 個胺基酸（約 2 個 $\u0007lpha$-螺旋轉折）出現一個 Leu，利用疏水作用互相緊扣。",
+      "⭐【白胺酸拉鍊 (Leucine Zipper)】：轉錄因子中常見的蛋白質二聚化結構域，每隔 7 個胺基酸（約 2 個 α-螺旋轉折）出現一個 Leu，利用疏水作用互相緊扣。",
       "⭐【mTORC1 活化開關】：細胞內刺激肌肉蛋白質合成（MPS）最強的信號分子。"
     ],
     "functions": "激活 mTOR 訊號途徑、刺激肌肉蛋白合成、生酮代謝供能。",
@@ -1091,9 +1091,9 @@ const AMINO_ACIDS_DATA = [
     "chiralCenters": 2,
     "absorption": "無",
     "mnemonicCode": "I 代表 Isoleucine。與 Leucine 互為異構體（Isomer）。",
-    "mnemonicFormula": "Iso（異構）白胺酸，側鏈分支在 $\beta$-碳上，形成第二丁基。",
+    "mnemonicFormula": "Iso（異構）白胺酸，側鏈分支在 β-碳上，形成第二丁基。",
     "examNotes": [
-      "⭐【雙手性中心 (Two Chiral Centers)】：20種胺基酸中唯二含有兩個手性中心的胺基酸之一（另一個為 Threonine 酥胺酸）！其 $\u0007lpha$-碳與 $\beta$-碳均為手性碳。",
+      "⭐【雙手性中心 (Two Chiral Centers)】：20種胺基酸中唯二含有兩個手性中心的胺基酸之一（另一個為 Threonine 酥胺酸）！其 α-碳與 β-碳均為手性碳。",
       "⭐【生糖兼生酮 (Glucogenic & Ketogenic)】：代謝後可生成琥珀醯輔酶A（生糖）與乙醯輔酶A（生酮）。",
       "⭐【支鏈疏水性】：高度疏水，常深埋於蛋白質內部疏水核心。"
     ],
@@ -1441,11 +1441,11 @@ const AMINO_ACIDS_DATA = [
     "chiralCenters": 1,
     "absorption": "無",
     "mnemonicCode": "P 代表 Proline。環狀結構像手銬把側鏈與主鏈鎖緊。",
-    "mnemonicFormula": "「脯」胺酸，唯一側鏈與主鏈 $\u0007lpha$-胺基成環的二級胺（亞胺酸 imino acid）。",
+    "mnemonicFormula": "「脯」胺酸，唯一側鏈與主鏈 α-胺基成環的二級胺（亞胺酸 imino acid）。",
     "examNotes": [
-      "⭐【唯一側鏈與主鏈相連成環】：側鏈 3 個碳與 $\u0007lpha$-胺基鍵結成五圓吡咯烷環，因此為二級胺（Imino acid）！",
-      "⭐【剛性結構，降低多肽鏈柔韌性】：五圓環限制了主鏈 N-C$\u0007lpha$ 鍵（$\\phi$ 角）旋轉，破壞常規 $\u0007lpha$-螺旋，稱為「$\u0007lpha$-Helix Breaker」。",
-      "⭐【常見於 $\beta$-轉折 (Beta-turn)】：由於其獨特的固定彎折角度，常出現在 $\beta$-turn 的第 2 或第 3 位，亦是膠原蛋白三股螺旋的關鍵成分（常被羥基化為羥脯胺酸）。",
+      "⭐【唯一側鏈與主鏈相連成環】：側鏈 3 個碳與 α-胺基鍵結成五圓吡咯烷環，因此為二級胺（Imino acid）！",
+      "⭐【剛性結構，降低多肽鏈柔韌性】：五圓環限制了主鏈 N-Cα 鍵（φ 角）旋轉，破壞常規 α-螺旋，稱為「α-Helix Breaker」。",
+      "⭐【常見於 β-轉折 (Beta-turn)】：由於其獨特的固定彎折角度，常出現在 β-turn 的第 2 或第 3 位，亦是膠原蛋白三股螺旋的關鍵成分（常被羥基化為羥脯胺酸）。",
       "⭐【無主鏈醯胺氫】：成肽鍵後無游離 N-H 提供氫鍵受體/供體。"
     ],
     "functions": "決定多肽鏈特定三度空間折疊、構成膠原蛋白堅韌結構、形成蛋白質轉折與髮夾結構。",
@@ -2051,7 +2051,7 @@ const AMINO_ACIDS_DATA = [
     "mnemonicCode": "F 代表 Phenylalanine（諧音 Fenylalanine，因為 P 已給了 Proline）。",
     "mnemonicFormula": "Phenyl（苯環）+ Alanine（丙胺酸）= 苯丙胺酸。側鏈就是丙胺酸甲基接上苯環！",
     "examNotes": [
-      "⭐【極強疏水芳香族】：側鏈為大體積非極性苯環，嚴格疏水，多包埋於蛋白質內部形成疏水核心或堆積作用（$\\pi$-$\\pi$ stacking）。",
+      "⭐【極強疏水芳香族】：側鏈為大體積非極性苯環，嚴格疏水，多包埋於蛋白質內部形成疏水核心或堆積作用（π-π stacking）。",
       "⭐【紫外線吸收峰 257 nm】：紫外吸光強度在芳香族中最弱（Trp > Tyr >> Phe）。",
       "⭐【苯丙酮尿症 (PKU)】：常見遺傳代謝疾病！缺乏苯丙胺酸羥化酶（PAH）無法將 Phe 轉化為 Tyr，導致 Phe 及苯丙酮酸在大腦蓄積引起智力障礙；患者日常食品必須標示「含苯丙胺酸」。"
     ],
@@ -2803,7 +2803,7 @@ const AMINO_ACIDS_DATA = [
     "mnemonicCode": "W 代表 Tryptophan（側鏈是龐大的雙環，形狀就如同雙 V 組成的「W」；亦可諧音 tWiptophan）。",
     "mnemonicFormula": "20種中「分子量最大」的巨無霸！側鏈含吲哚雙環系統。",
     "examNotes": [
-      "⭐【20種中分子量最大】：分子量 204.23 g/mol，體積最大，富含共軛 $\\pi$ 電子。",
+      "⭐【20種中分子量最大】：分子量 204.23 g/mol，體積最大，富含共軛 π 電子。",
       "⭐【蛋白質 280 nm 紫外線定量的主因】：Trp 在 280 nm 具有最強吸光度（消光係數遠大於 Tyr，Phe 在 280 nm 幾乎不吸收），分光光度計測定蛋白質濃度（A280法）主要依賴 Trp 與 Tyr 的吸光！",
       "⭐【天然螢光發色團】：蛋白質的內源固有螢光主要來自 Trp 殘基，可用於探測蛋白質折疊狀態。",
       "⭐【神經與睡眠關鍵】：血清素（5-HT，調節情緒）與褪黑激素（Melatonin，睡眠調節）的唯一生物合成前驅物，亦可合成維生素 B3（菸鹼酸）。"
@@ -3743,7 +3743,7 @@ const AMINO_ACIDS_DATA = [
     "mw": 121.16,
     "pI": 5.07,
     "pK1": 1.96,
-    "pK2": 8.18,
+    "pK2": 10.28,
     "pKR": 8.18,
     "netCharge74": 0,
     "sideChainFormula": "-CH2-SH",
@@ -4591,12 +4591,12 @@ const AMINO_ACIDS_DATA = [
     "chiralCenters": 1,
     "absorption": "無",
     "mnemonicCode": "K 代表 Lysine（L 已被 Leucine 捷足先登，英文字母表中排在 L 前面的是 K）。側鏈有 4 個碳鏈，末端為一級胺。",
-    "mnemonicFormula": "側鏈有 4 個碳（$\u0007lpha, \beta, \\gamma, \\delta, \\epsilon$），末端是 $\\epsilon$-胺基。生理 pH 下帶 +1 價正電。",
+    "mnemonicFormula": "側鏈有 4 個碳（α, β, γ, δ, ε），末端是 ε-胺基。生理 pH 下帶 +1 價正電。",
     "examNotes": [
       "⭐【帶正電鹼性 (pKR = 10.53)】：在人體生理 pH (7.4) 下幾乎完全質子化為 -NH3+，淨電荷為 +1！",
       "⭐【純生酮胺基酸】：與 Leucine 並列為僅有的兩個純生酮必需胺基酸！",
       "⭐【表觀遺傳調控中樞 (Epigenetics)】：組蛋白（Histone）尾端富含 Lys，其帶正電與帶負電的 DNA 緊密結合；Lys 的乙醯化（中和正電開啟轉錄）與甲基化是基因表達調控最關鍵機制！",
-      "⭐【泛素化標記 (Ubiquitination)】：蛋白質降解標籤（泛素）共價連接於受質蛋白的 Lys 側鏈 $\\epsilon$-胺基上。"
+      "⭐【泛素化標記 (Ubiquitination)】：蛋白質降解標籤（泛素）共價連接於受質蛋白的 Lys 側鏈 ε-胺基上。"
     ],
     "functions": "染色質組蛋白結合與表觀修飾、泛素-蛋白酶體降解途徑連接點、膠原蛋白交聯。",
     "tags": [
@@ -5708,7 +5708,7 @@ const AMINO_ACIDS_DATA = [
     "mnemonicCode": "D 代表 asparDate（音近 D，且在字母表中緊隨在 ABC 之後的第一個酸性胺基酸）。",
     "mnemonicFormula": "總共有 4 個碳（骨架 2 碳 + 側鏈 2 碳），側鏈為 -CH2-COOH。生理 pH 下帶 -1 負電。",
     "examNotes": [
-      "⭐【帶負電酸性 (pKR = 3.65)】：側鏈 $\beta$-羧基在生理 pH (7.4) 下幾乎 100% 解離為 -COO⁻，淨電荷為 -1！",
+      "⭐【帶負電酸性 (pKR = 3.65)】：側鏈 β-羧基在生理 pH (7.4) 下幾乎 100% 解離為 -COO⁻，淨電荷為 -1！",
       "⭐【蘋果酸-天門冬胺酸穿梭 (Malate-Aspartate Shuttle)】：心臟與肝臟細胞將胞質 NADH 的還原當量穿透粒線體內膜的關鍵載體，產生約 2.5 個 ATP（相較甘油磷酸穿梭更高產）。",
       "⭐【尿素循環第二個氮源】：在尿素循環中，Asp 提供生成尿素分子中的第二個氮原子（與瓜胺酸縮合生成精胺酸琥珀酸）！"
     ],
@@ -5974,9 +5974,9 @@ const AMINO_ACIDS_DATA = [
     "mnemonicCode": "E 代表 glutEmate（音同 E，排在 D 之後的五碳酸性胺基酸）。",
     "mnemonicFormula": "比 Asp 多一個 -CH2- 碳，總共有 5 個碳。單鈉鹽（MSG）即為味精提鮮成分。",
     "examNotes": [
-      "⭐【帶負電酸性 (pKR = 4.25)】：側鏈 $\\gamma$-羧基在生理 pH (7.4) 下完全解離，淨電荷為 -1！",
-      "⭐【中樞神經系統主要興奮性神經遞質】：大腦皮層最強的興奮性訊號物質（作用於 NMDA 與 AMPA 受體）；其脫羧產物 GABA（$\\gamma$-胺基丁酸）則是主要「抑制性」遞質！",
-      "⭐【氨基酸代謝交匯十字路口】：體內所有胺基酸的轉氨反應（Transamination）幾乎都將氨基匯集給 $\u0007lpha$-酮戊二酸生成 Glu，再由肝臟麩胺酸脫氫酶進行氧化脫氨！",
+      "⭐【帶負電酸性 (pKR = 4.25)】：側鏈 γ-羧基在生理 pH (7.4) 下完全解離，淨電荷為 -1！",
+      "⭐【中樞神經系統主要興奮性神經遞質】：大腦皮層最強的興奮性訊號物質（作用於 NMDA 與 AMPA 受體）；其脫羧產物 GABA（γ-胺基丁酸）則是主要「抑制性」遞質！",
+      "⭐【氨基酸代謝交匯十字路口】：體內所有胺基酸的轉氨反應（Transamination）幾乎都將氨基匯集給 α-酮戊二酸生成 Glu，再由肝臟麩胺酸脫氫酶進行氧化脫氨！",
       "⭐【味精 (MSG)】：麩胺酸單鈉鹽激活舌頭上的鮮味受體（T1R1/T1R3），是現代調味料鮮味來源。"
     ],
     "functions": "大腦主要興奮性神經遞質、轉氨代謝核心交會點、合成 GABA 前體、穀胱甘肽組分。",

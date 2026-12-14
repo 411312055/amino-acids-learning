@@ -409,6 +409,23 @@ function switchTab(tabName) {
   }
 }
 
+// Negation-aware text search: avoids false positives like "不能形成雙硫鍵" when searching "雙硫鍵"
+function hasPositiveMatch(text, query) {
+  if (!text || !query) return false;
+  const lower = text.toLowerCase();
+  const negPrefixes = ['不能形成', '不形成', '無法形成', '不會形成', '沒有', '不能', '不會', '不可', '無法', '不含', '非', '無', '不'];
+  const queryStartsNeg = negPrefixes.some(neg => query.startsWith(neg));
+  let idx = lower.indexOf(query);
+  while (idx !== -1) {
+    if (queryStartsNeg) return true;
+    const before = lower.slice(Math.max(0, idx - 6), idx);
+    const isNegated = negPrefixes.some(neg => before.endsWith(neg));
+    if (!isNegated) return true;
+    idx = lower.indexOf(query, idx + query.length);
+  }
+  return false;
+}
+
 // Render Amino Acids Grid
 function renderAminoGrid() {
   const query = state.searchQuery;
@@ -433,9 +450,11 @@ function renderAminoGrid() {
       const matchCode1 = aa.code1.toLowerCase().includes(query);
       const matchFormula = aa.formula.toLowerCase().includes(query);
       const matchSide = aa.sideChainFormula.toLowerCase().includes(query);
-      const matchNotes = aa.examNotes.some(note => note.toLowerCase().includes(query));
-      const matchMnemonic = aa.mnemonicFormula.toLowerCase().includes(query);
-      return matchNameZh || matchNameEn || matchCode3 || matchCode1 || matchFormula || matchSide || matchNotes || matchMnemonic;
+      const matchTags = Array.isArray(aa.tags) && aa.tags.some(t => hasPositiveMatch(t, query));
+      const matchFunctions = hasPositiveMatch(aa.functions || '', query);
+      const matchNotes = aa.examNotes.some(note => hasPositiveMatch(note, query));
+      const matchMnemonic = hasPositiveMatch(aa.mnemonicFormula || '', query);
+      return matchNameZh || matchNameEn || matchCode3 || matchCode1 || matchFormula || matchSide || matchTags || matchFunctions || matchNotes || matchMnemonic;
     }
     
     return true;

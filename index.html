@@ -786,8 +786,35 @@
             </tbody>
           </table>
         </div>
+
+        <!-- Data Sources & Verification Audit Log -->
+        <div style="margin-top: 2rem; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 1.5rem;">
+          <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.5rem;">
+            <span>📚</span> 資料來源與內容查核紀錄 (Data Sources &amp; Verification Log)
+          </h3>
+          <div style="font-size: 0.88rem; line-height: 1.75; color: var(--text-muted);">
+            <p style="margin-bottom: 0.6rem;">
+              <strong style="color: var(--text-main);">1. 數值與教科書出處：</strong><br>
+              • <strong>pK₁、pK₂、pK_R 與等電點 pI</strong>：全部 20 種標準胺基酸數值均依據 <em>Lehninger Principles of Biochemistry</em> (8th ed., David L. Nelson &amp; Michael M. Cox, W. H. Freeman, 2021), <strong>Table 3-1</strong>（Properties and Conventions Associated with the Common Amino Acids Found in Proteins）逐筆核對。<br>
+              • <strong>分子量（MW）與分子式</strong>：核對 NCBI <strong>PubChem</strong> 資料庫與 IUPAC 標準原子量。
+            </p>
+            <p style="margin-bottom: 0.6rem;">
+              <strong style="color: var(--text-main);">2. 內容查核與修正紀錄（2026/12/14）：</strong><br>
+              • <strong>半胱胺酸（Cysteine, Cys）數值修正</strong>：核對 Lehninger Table 3-1 時發現初版將 Cys 的 α-胺基解離常數 <code>pK₂</code> 誤填為側鏈 <code>pK_R</code>（8.18），已修正為標準值 <code>pK₁ = 1.96</code>、<code>pK₂ = 10.28</code>、<code>pK_R = 8.18</code>、<code>pI = 5.07</code>；其餘 19 種胺基酸之 pK₁、pK₂、pK_R、pI 與分子量皆已逐筆核對無誤。<br>
+              • <strong>希臘字母與數學符號修正</strong>：全面掃描 20 筆資料並將 18 處異常跳脫字串修正為標準 Unicode 希臘字母（α、β、γ、δ、ε、φ、π），確認全站無顯示異常。<br>
+              • <strong>搜尋否定語境過濾</strong>：改進搜尋比對邏輯，排除「不形成／不能形成」等否定描述，使搜尋「雙硫鍵」時僅精準回傳半胱胺酸（Cys），不再誤列甲硫胺酸（Met）。
+            </p>
+          </div>
+        </div>
       </div>
     </section>
+
+    <!-- Global Citation Footer -->
+    <footer style="margin-top: 2.5rem; padding: 1rem 1.25rem; border-top: 1px solid var(--border-subtle); font-size: 0.8rem; color: var(--text-muted); text-align: center; line-height: 1.6;">
+      資料來源：<em>Lehninger Principles of Biochemistry</em> (8th ed., Nelson &amp; Cox, 2021), Table 3-1 &amp; NCBI PubChem ｜
+      20 種胺基酸數值（MW、pK₁、pK₂、pK_R、pI）已於 2026/12/14 全數人工核對完成（詳見「速記精華表」底部查核紀錄）｜
+      國立東華大學 化學系 李致誠（411312055）
+    </footer>
 
   </main>
 
